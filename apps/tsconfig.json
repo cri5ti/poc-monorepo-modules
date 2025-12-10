@@ -9,6 +9,9 @@
   "exclude": ["node_modules", "dist"],
   "references": [
     {
+      "path": "../modules/feat-projects"
+    },
+    {
       "path": "../modules/feat-invoice"
     },
     {
@@ -22,4 +25,3 @@
     }
   ]
 }
-

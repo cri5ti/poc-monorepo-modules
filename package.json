@@ -3,22 +3,32 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "workspaces": [
+    "modules/*",
+    "apps"
+  ],
   "scripts": {
     "build": "nx run-many -t build",
     "dev": "vite",
     "preview": "vite preview",
     "clean": "rm -rf dist modules/*/dist apps/dist .nx",
     "sync": "nx g @nx/js:typescript-sync --skip-nx-cache",
-    "lint": "nx run-many -t lint"
+    "lint": "nx run-many -t lint",
+    "new-feat": "node scripts/new-feat.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@babel/core": "^7.14.5",
+    "@babel/preset-react": "^7.14.5",
     "@nx/eslint": "^22.2.0",
     "@nx/eslint-plugin": "^22.2.0",
     "@nx/js": "^22.2.0",
     "@nx/react": "^22.2.0",
+    "@swc-node/register": "~1.9.1",
+    "@swc/core": "~1.5.7",
+    "@swc/helpers": "~0.5.11",
     "@types/node": "^24.10.2",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
@@ -26,12 +36,20 @@
     "@typescript-eslint/parser": "^8.49.0",
     "@vitejs/plugin-react": "^5.1.2",
     "eslint": "^9.39.1",
+    "eslint-plugin-import": "2.31.0",
+    "eslint-plugin-jsx-a11y": "6.10.1",
+    "eslint-plugin-react": "7.35.0",
+    "eslint-plugin-react-hooks": "5.0.0",
     "nx": "^22.2.0",
+    "prettier": "^2.6.2",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "react-router-dom": "^7.10.1",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.49.0",
     "vite": "^7.2.7"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
   }
 }

@@ -1,0 +1,30 @@
+{
+  "name": "feat-projects",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "modules/feat-projects/src",
+  "projectType": "library",
+  "tags": [
+    "scope:feature"
+  ],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/modules/feat-projects",
+        "main": "modules/feat-projects/src/index.ts",
+        "tsConfig": "modules/feat-projects/tsconfig.json",
+        "assets": []
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"]
+    }
+  },
+  "implicitDependencies": [
+    "utils",
+    "ux",
+    "app-framework"
+  ]
+}

@@ -13,6 +13,7 @@ export default defineConfig({
       '@app/app-shell': path.resolve(__dirname, './modules/app-shell/src'),
       '@app/feat-customer': path.resolve(__dirname, './modules/feat-customer/src'),
       '@app/feat-invoice': path.resolve(__dirname, './modules/feat-invoice/src'),
+      '@app/feat-projects': path.resolve(__dirname, './modules/feat-projects/src'),
     },
   },
   build: {

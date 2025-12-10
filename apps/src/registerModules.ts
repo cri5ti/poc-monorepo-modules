@@ -15,5 +15,10 @@ export const registerModules = () => {
     route: '/invoice',
     loader: () => import('@app/feat-invoice').then((mod) => ({ default: mod.InvoiceView })) as Promise<{ default: React.ComponentType }>,
   });
+  // Register Projects module
+  moduleRegistry.register({
+    name: 'Projects',
+    route: '/projects',
+    loader: () => import('@app/feat-projects').then((mod) => ({ default: mod.ProjectsView })) as Promise<{ default: React.ComponentType }>,
+  });
 };
-
