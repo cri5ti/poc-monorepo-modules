@@ -134,7 +134,7 @@ fs.writeFileSync(indexPath, `export { ${viewName} } from './${viewName}';\n`);
 
 // 7. Register module
 console.log('7. Registering module...');
-let registerModules = fs.readFileSync('apps/src/registerModules.ts', 'utf8');
+let registerModules = fs.readFileSync('app/src/registerModules.ts', 'utf8');
 const registration = `\n  // Register ${displayName} module
   moduleRegistry.register({
     name: '${displayName}',
@@ -145,7 +145,7 @@ registerModules = registerModules.replace(
   /(\s+});\s*$/,
   `${registration}$1};`
 );
-fs.writeFileSync('apps/src/registerModules.ts', registerModules);
+fs.writeFileSync('app/src/registerModules.ts', registerModules);
 
 // 8. Run sync (optional - will auto-sync on build if needed)
 console.log('8. Syncing TypeScript references...');

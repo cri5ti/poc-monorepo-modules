@@ -16,12 +16,12 @@ const alias = modules.reduce((acc, moduleName) => {
 
 export default defineConfig({
   plugins: [react()],
-  root: path.resolve(__dirname, './apps'),
+  root: path.resolve(__dirname, './app'),
   resolve: {
     alias,
   },
   build: {
-    outDir: path.resolve(__dirname, './dist/apps'),
+    outDir: path.resolve(__dirname, './dist/app'),
     rollupOptions: {
       output: {
         manualChunks: (id) => {

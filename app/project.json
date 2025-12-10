@@ -9,7 +9,7 @@
         "commands": ["vite build"],
         "cwd": "{workspaceRoot}"
       },
-      "outputs": ["{workspaceRoot}/dist/apps"]
+      "outputs": ["{workspaceRoot}/dist/app"]
     }
   },
   "implicitDependencies": ["utils", "ux", "app-framework", "app-shell"]
