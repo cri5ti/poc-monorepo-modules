@@ -1,0 +1,21 @@
+{
+  "name": "ux",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "modules/ux/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/modules/ux",
+        "main": "modules/ux/src/index.ts",
+        "tsConfig": "modules/ux/tsconfig.json",
+        "assets": []
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["utils"]
+}
+

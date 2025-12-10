@@ -1,0 +1,21 @@
+{
+  "name": "app-framework",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "modules/app-framework/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/modules/app-framework",
+        "main": "modules/app-framework/src/index.ts",
+        "tsConfig": "modules/app-framework/tsconfig.json",
+        "assets": []
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["utils"]
+}
+

@@ -1,0 +1,21 @@
+{
+  "name": "feat-customer",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "modules/feat-customer/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/modules/feat-customer",
+        "main": "modules/feat-customer/src/index.ts",
+        "tsConfig": "modules/feat-customer/tsconfig.json",
+        "assets": []
+      }
+    }
+  },
+  "tags": [],
+  "implicitDependencies": ["utils", "ux", "app-framework"]
+}
+

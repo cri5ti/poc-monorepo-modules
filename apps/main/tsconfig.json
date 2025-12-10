@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "composite": true,
+    "jsx": "react-jsx"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../../modules/utils" },
+    { "path": "../../modules/ux" },
+    { "path": "../../modules/app-framework" },
+    { "path": "../../modules/app-shell" },
+    { "path": "../../modules/feat-customer" },
+    { "path": "../../modules/feat-invoice" }
+  ]
+}
+

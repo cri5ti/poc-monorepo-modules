@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": false,
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@monorepo-mods/utils": ["./modules/utils/src"],
+      "@monorepo-mods/ux": ["./modules/ux/src"],
+      "@monorepo-mods/app-framework": ["./modules/app-framework/src"],
+      "@monorepo-mods/app-shell": ["./modules/app-shell/src"],
+      "@monorepo-mods/feat-customer": ["./modules/feat-customer/src"],
+      "@monorepo-mods/feat-invoice": ["./modules/feat-invoice/src"]
+    }
+  },
+  "references": [
+    { "path": "./modules/utils" },
+    { "path": "./modules/ux" },
+    { "path": "./modules/app-framework" },
+    { "path": "./modules/app-shell" },
+    { "path": "./modules/feat-customer" },
+    { "path": "./modules/feat-invoice" },
+    { "path": "./apps/main" }
+  ],
+  "files": [],
+  "include": []
+}
+
