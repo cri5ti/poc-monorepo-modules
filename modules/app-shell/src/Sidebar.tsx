@@ -21,7 +21,9 @@ export const Sidebar: React.FC = () => {
         {modules.map((module) => (
           <div
             key={module.route}
-            onClick={() => navigate(module.route)}
+            onClick={() => {
+              void navigate(module.route);
+            }}
             style={{
               padding: '10px',
               cursor: 'pointer',

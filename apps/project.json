@@ -19,9 +19,13 @@
       "options": {
         "buildTarget": "app:build"
       }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": [],
+  "tags": ["scope:app"],
   "implicitDependencies": ["utils", "ux", "app-framework", "app-shell"]
 }
 

@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useEffect, useState } from 'react';
+import React, { Suspense, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { moduleRegistry } from '@app/app-framework';
 import { Page } from '@app/ux';
@@ -24,8 +24,8 @@ export const PagePresenter: React.FC = () => {
         setComponent(() => mod.default);
         setLoading(false);
       })
-      .catch((err) => {
-        setError(err.message);
+      .catch((err: unknown) => {
+        setError(err instanceof Error ? err.message : 'Unknown error');
         setLoading(false);
       });
   }, [location.pathname]);

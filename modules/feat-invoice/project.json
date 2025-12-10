@@ -13,9 +13,13 @@
         "tsConfig": "modules/feat-invoice/tsconfig.json",
         "assets": []
       }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": [],
+  "tags": ["scope:feature"],
   "implicitDependencies": ["utils", "app-framework"]
 }
 

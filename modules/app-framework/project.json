@@ -13,9 +13,13 @@
         "tsConfig": "modules/app-framework/tsconfig.json",
         "assets": []
       }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": [],
+  "tags": ["scope:framework"],
   "implicitDependencies": ["utils"]
 }
 
