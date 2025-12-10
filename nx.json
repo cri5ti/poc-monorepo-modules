@@ -14,7 +14,6 @@
       "executor": "@nx/eslint:lint",
       "inputs": [
         "default",
-        "{workspaceRoot}/.eslintrc.json",
         "{workspaceRoot}/eslint.config.mjs"
       ]
     }
@@ -24,8 +23,7 @@
     "production": [
       "default",
       "!{projectRoot}/**/?(*.)+(spec|test).[jt]s?(x)?(.snap)",
-      "!{projectRoot}/tsconfig.spec.json",
-      "!{projectRoot}/.eslintrc.json"
+      "!{projectRoot}/tsconfig.spec.json"
     ],
     "sharedGlobals": []
   },

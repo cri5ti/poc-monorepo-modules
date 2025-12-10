@@ -31,4 +31,4 @@ Then just edit the generated component and you're done!
 - Feature modules **cannot** depend on:
   - Other feature modules
   - `scope:shell` (app-shell)
-  - `scope:app` (apps)
+  - `scope:app` (app)

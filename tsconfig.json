@@ -1,5 +1,13 @@
 {
+  "compileOnSave": false,
   "compilerOptions": {
+    "declaration": true,
+    "moduleResolution": "bundler",
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "baseUrl": ".",
     "jsx": "react-jsx",
     "strict": true,
     "esModuleInterop": true,
@@ -9,35 +17,27 @@
     "noEmit": false,
     "composite": true,
     "declarationMap": true,
-    "incremental": true
+    "incremental": true,
+    "paths": {
+      "@app/utils": ["./modules/utils/src"],
+      "@app/ux": ["./modules/ux/src"],
+      "@app/app-framework": ["./modules/app-framework/src"],
+      "@app/app-shell": ["./modules/app-shell/src"],
+      "@app/feat-customer": ["./modules/feat-customer/src"],
+      "@app/feat-invoice": ["./modules/feat-invoice/src"],
+      "@app/feat-projects": ["./modules/feat-projects/src"]
+    }
   },
   "references": [
-    {
-      "path": "./modules/utils"
-    },
-    {
-      "path": "./modules/ux"
-    },
-    {
-      "path": "./modules/app-framework"
-    },
-    {
-      "path": "./modules/app-shell"
-    },
-    {
-      "path": "./modules/feat-customer"
-    },
-    {
-      "path": "./modules/feat-invoice"
-    },
-    {
-      "path": "./app"
-    },
-    {
-      "path": "./modules/feat-projects"
-    }
+    { "path": "./modules/utils" },
+    { "path": "./modules/ux" },
+    { "path": "./modules/app-framework" },
+    { "path": "./modules/app-shell" },
+    { "path": "./modules/feat-customer" },
+    { "path": "./modules/feat-invoice" },
+    { "path": "./app" },
+    { "path": "./modules/feat-projects" }
   ],
   "files": [],
-  "include": [],
-  "extends": "./tsconfig.base.json"
+  "include": []
 }

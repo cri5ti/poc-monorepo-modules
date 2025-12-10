@@ -71,21 +71,17 @@ const tsconfig = {
 };
 fs.writeFileSync(tsconfigPath, JSON.stringify(tsconfig, null, 2) + '\n');
 
-// 3. Update tsconfig.base.json paths and tsconfig.json references
+// 3. Update tsconfig.json paths and references
 console.log('3. Updating TypeScript configs...');
-// Update paths in tsconfig.base.json
-const baseTsconfig = JSON.parse(fs.readFileSync('tsconfig.base.json', 'utf8'));
-if (!baseTsconfig.compilerOptions) {
-  baseTsconfig.compilerOptions = {};
-}
-if (!baseTsconfig.compilerOptions.paths) {
-  baseTsconfig.compilerOptions.paths = {};
-}
-baseTsconfig.compilerOptions.paths[`@app/${featName}`] = [`./${moduleDir}/src`];
-fs.writeFileSync('tsconfig.base.json', JSON.stringify(baseTsconfig, null, 2) + '\n');
-
-// Update references in tsconfig.json
 const rootTsconfig = JSON.parse(fs.readFileSync('tsconfig.json', 'utf8'));
+if (!rootTsconfig.compilerOptions) {
+  rootTsconfig.compilerOptions = {};
+}
+if (!rootTsconfig.compilerOptions.paths) {
+  rootTsconfig.compilerOptions.paths = {};
+}
+// Update paths
+rootTsconfig.compilerOptions.paths[`@app/${featName}`] = [`./${moduleDir}/src`];
 if (!rootTsconfig.references) {
   rootTsconfig.references = [];
 }
