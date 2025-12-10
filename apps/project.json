@@ -2,7 +2,15 @@
   "name": "app",
   "tags": ["scope:app"],
   "targets": {
-    "build": {}
+    "build": {
+      "executor": "nx:run-commands",
+      "dependsOn": ["^build"],
+      "options": {
+        "commands": ["vite build"],
+        "cwd": "{workspaceRoot}"
+      },
+      "outputs": ["{workspaceRoot}/dist/apps"]
+    }
   },
   "implicitDependencies": ["utils", "ux", "app-framework", "app-shell"]
 }

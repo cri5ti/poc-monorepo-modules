@@ -9,6 +9,8 @@
   ],
   "scripts": {
     "build": "nx run-many -t build",
+    "build:libs": "nx run-many -t build --exclude=app",
+    "build:app": "nx build app",
     "dev": "vite",
     "preview": "vite preview",
     "clean": "rm -rf dist modules/*/dist apps/dist .nx",
