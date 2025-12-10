@@ -2,11 +2,7 @@
   "name": "app-shell",
   "tags": ["scope:shell"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/app-shell/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils", "ux", "app-framework"]
 }

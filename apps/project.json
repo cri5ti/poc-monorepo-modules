@@ -2,11 +2,7 @@
   "name": "app",
   "tags": ["scope:app"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "apps/src/main.tsx"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils", "ux", "app-framework", "app-shell"]
 }

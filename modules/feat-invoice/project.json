@@ -2,11 +2,7 @@
   "name": "feat-invoice",
   "tags": ["scope:feature"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/feat-invoice/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils", "app-framework"]
 }

@@ -2,10 +2,6 @@
   "name": "utils",
   "tags": ["scope:shared"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/utils/src/index.ts"
-      }
-    }
+    "build": {}
   }
 }

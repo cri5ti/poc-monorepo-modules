@@ -2,11 +2,7 @@
   "name": "app-framework",
   "tags": ["scope:framework"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/app-framework/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils"]
 }

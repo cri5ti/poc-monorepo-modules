@@ -2,11 +2,7 @@
   "name": "ux",
   "tags": ["scope:shared"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/ux/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils"]
 }

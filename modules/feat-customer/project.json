@@ -2,11 +2,7 @@
   "name": "feat-customer",
   "tags": ["scope:feature"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/feat-customer/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils", "ux", "app-framework"]
 }

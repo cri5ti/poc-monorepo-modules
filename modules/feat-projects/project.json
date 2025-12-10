@@ -2,11 +2,7 @@
   "name": "feat-projects",
   "tags": ["scope:feature"],
   "targets": {
-    "build": {
-      "options": {
-        "main": "modules/feat-projects/src/index.ts"
-      }
-    }
+    "build": {}
   },
   "implicitDependencies": ["utils", "ux", "app-framework"]
 }
