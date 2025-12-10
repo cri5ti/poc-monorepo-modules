@@ -1,7 +1,7 @@
 import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { moduleRegistry } from '@monorepo-mods/app-framework';
-import { Page } from '@monorepo-mods/ux';
+import { moduleRegistry } from '@app/app-framework';
+import { Page } from '@app/ux';
 
 export const PagePresenter: React.FC = () => {
   const location = useLocation();

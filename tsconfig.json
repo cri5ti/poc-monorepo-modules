@@ -18,12 +18,12 @@
     "incremental": true,
     "baseUrl": ".",
     "paths": {
-      "@monorepo-mods/utils": ["./modules/utils/src"],
-      "@monorepo-mods/ux": ["./modules/ux/src"],
-      "@monorepo-mods/app-framework": ["./modules/app-framework/src"],
-      "@monorepo-mods/app-shell": ["./modules/app-shell/src"],
-      "@monorepo-mods/feat-customer": ["./modules/feat-customer/src"],
-      "@monorepo-mods/feat-invoice": ["./modules/feat-invoice/src"]
+      "@app/utils": ["./modules/utils/src"],
+      "@app/ux": ["./modules/ux/src"],
+      "@app/app-framework": ["./modules/app-framework/src"],
+      "@app/app-shell": ["./modules/app-shell/src"],
+      "@app/feat-customer": ["./modules/feat-customer/src"],
+      "@app/feat-invoice": ["./modules/feat-invoice/src"]
     }
   },
   "references": [
@@ -33,7 +33,7 @@
     { "path": "./modules/app-shell" },
     { "path": "./modules/feat-customer" },
     { "path": "./modules/feat-invoice" },
-    { "path": "./apps/main" }
+    { "path": "./apps" }
   ],
   "files": [],
   "include": []

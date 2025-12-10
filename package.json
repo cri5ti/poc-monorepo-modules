@@ -1,5 +1,5 @@
 {
-  "name": "monorepo-mods",
+  "name": "app",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -7,7 +7,7 @@
     "build": "nx run-many -t build",
     "dev": "vite",
     "preview": "vite preview",
-    "clean": "rm -rf dist modules/*/dist apps/*/dist .nx"
+    "clean": "rm -rf dist modules/*/dist apps/dist .nx"
   },
   "keywords": [],
   "author": "",

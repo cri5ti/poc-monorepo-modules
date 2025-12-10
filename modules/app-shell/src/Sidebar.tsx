@@ -1,6 +1,6 @@
 import React from 'react';
-import { useRouter } from '@monorepo-mods/app-framework';
-import { moduleRegistry } from '@monorepo-mods/app-framework';
+import { useRouter } from '@app/app-framework';
+import { moduleRegistry } from '@app/app-framework';
 
 export const Sidebar: React.FC = () => {
   const { navigate, pathname } = useRouter();

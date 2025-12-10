@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sidebar, PagePresenter } from '@monorepo-mods/app-shell';
+import { Sidebar, PagePresenter } from '@app/app-shell';
 
 export const App: React.FC = () => {
   return (

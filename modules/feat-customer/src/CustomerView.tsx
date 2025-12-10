@@ -1,6 +1,6 @@
 import React from 'react';
-import { Page, Label, Button } from '@monorepo-mods/ux';
-import { formatCurrency } from '@monorepo-mods/utils';
+import { Page, Label, Button } from '@app/ux';
+import { formatCurrency } from '@app/utils';
 
 export const CustomerView: React.FC = () => {
   return (

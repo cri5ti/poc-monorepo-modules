@@ -12,8 +12,7 @@ modules/
   app-shell/      - Sidebar and page presenter
   feat-customer/  - Customer feature module
   feat-invoice/   - Invoice feature module
-apps/
-  main/           - Main application entry point
+apps/            - Main application entry point
 ```
 
 ## Module Isolation

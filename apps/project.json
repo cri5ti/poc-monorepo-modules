@@ -1,23 +1,23 @@
 {
-  "name": "main",
+  "name": "app",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "apps/main/src",
+  "sourceRoot": "apps/src",
   "projectType": "application",
   "targets": {
     "build": {
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apps/main",
-        "main": "apps/main/src/main.tsx",
-        "tsConfig": "apps/main/tsconfig.json",
+        "outputPath": "dist/apps",
+        "main": "apps/src/main.tsx",
+        "tsConfig": "apps/tsconfig.json",
         "assets": []
       }
     },
     "serve": {
       "executor": "@nx/js:node",
       "options": {
-        "buildTarget": "main:build"
+        "buildTarget": "app:build"
       }
     }
   },
