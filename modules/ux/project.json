@@ -1,25 +1,12 @@
 {
   "name": "ux",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "modules/ux/src",
-  "projectType": "library",
+  "tags": ["scope:shared"],
   "targets": {
     "build": {
-      "executor": "@nx/js:tsc",
-      "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/modules/ux",
-        "main": "modules/ux/src/index.ts",
-        "tsConfig": "modules/ux/tsconfig.json",
-        "assets": []
+        "main": "modules/ux/src/index.ts"
       }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": ["scope:shared"],
   "implicitDependencies": ["utils"]
 }
-

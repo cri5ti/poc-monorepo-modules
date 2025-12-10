@@ -28,12 +28,21 @@ execSync(
   { stdio: 'inherit' }
 );
 
-// 2. Add tag to project.json and remove local eslint config
-console.log('2. Adding scope:feature tag...');
+// 2. Simplify project.json to minimal format and remove local eslint config
+console.log('2. Simplifying project.json...');
 const projectJsonPath = path.join(moduleDir, 'project.json');
-const projectJson = JSON.parse(fs.readFileSync(projectJsonPath, 'utf8'));
-projectJson.tags = ['scope:feature'];
-projectJson.implicitDependencies = ['utils', 'ux', 'app-framework'];
+const projectJson = {
+  name: featName,
+  tags: ['scope:feature'],
+  targets: {
+    build: {
+      options: {
+        main: `${moduleDir}/src/index.ts`
+      }
+    }
+  },
+  implicitDependencies: ['utils', 'ux', 'app-framework']
+};
 fs.writeFileSync(projectJsonPath, JSON.stringify(projectJson, null, 2) + '\n');
 
 // Remove local eslint config if it exists (use root config)

@@ -1,31 +1,12 @@
 {
   "name": "app",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "apps/src",
-  "projectType": "application",
+  "tags": ["scope:app"],
   "targets": {
     "build": {
-      "executor": "@nx/js:tsc",
-      "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apps",
-        "main": "apps/src/main.tsx",
-        "tsConfig": "apps/tsconfig.json",
-        "assets": []
+        "main": "apps/src/main.tsx"
       }
-    },
-    "serve": {
-      "executor": "@nx/js:node",
-      "options": {
-        "buildTarget": "app:build"
-      }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": ["scope:app"],
   "implicitDependencies": ["utils", "ux", "app-framework", "app-shell"]
 }
-

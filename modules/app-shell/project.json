@@ -1,25 +1,12 @@
 {
   "name": "app-shell",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "modules/app-shell/src",
-  "projectType": "library",
+  "tags": ["scope:shell"],
   "targets": {
     "build": {
-      "executor": "@nx/js:tsc",
-      "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/modules/app-shell",
-        "main": "modules/app-shell/src/index.ts",
-        "tsConfig": "modules/app-shell/tsconfig.json",
-        "assets": []
+        "main": "modules/app-shell/src/index.ts"
       }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": ["scope:shell"],
   "implicitDependencies": ["utils", "ux", "app-framework"]
 }
-

@@ -13,7 +13,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist modules/*/dist apps/dist .nx",
     "sync": "nx g @nx/js:typescript-sync --skip-nx-cache",
-    "lint": "nx run-many -t lint",
+    "lint": "nx run-many -t eslint:lint",
     "new-feat": "node scripts/new-feat.js"
   },
   "keywords": [],

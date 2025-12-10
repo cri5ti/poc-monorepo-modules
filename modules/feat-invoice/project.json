@@ -1,25 +1,12 @@
 {
   "name": "feat-invoice",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "modules/feat-invoice/src",
-  "projectType": "library",
+  "tags": ["scope:feature"],
   "targets": {
     "build": {
-      "executor": "@nx/js:tsc",
-      "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/modules/feat-invoice",
-        "main": "modules/feat-invoice/src/index.ts",
-        "tsConfig": "modules/feat-invoice/tsconfig.json",
-        "assets": []
+        "main": "modules/feat-invoice/src/index.ts"
       }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
     }
   },
-  "tags": ["scope:feature"],
   "implicitDependencies": ["utils", "app-framework"]
 }
-
