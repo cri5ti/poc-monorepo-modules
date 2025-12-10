@@ -7,7 +7,8 @@
     "build": "nx run-many -t build",
     "dev": "vite",
     "preview": "vite preview",
-    "clean": "rm -rf dist modules/*/dist apps/dist .nx"
+    "clean": "rm -rf dist modules/*/dist apps/dist .nx",
+    "sync": "nx g @nx/js:typescript-sync --skip-nx-cache"
   },
   "keywords": [],
   "author": "",

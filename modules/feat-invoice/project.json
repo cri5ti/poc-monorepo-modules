@@ -16,6 +16,6 @@
     }
   },
   "tags": [],
-  "implicitDependencies": ["utils", "ux", "app-framework"]
+  "implicitDependencies": ["utils", "app-framework"]
 }
 

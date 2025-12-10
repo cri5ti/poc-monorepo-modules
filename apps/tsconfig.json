@@ -8,12 +8,18 @@
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"],
   "references": [
-    { "path": "../modules/utils" },
-    { "path": "../modules/ux" },
-    { "path": "../modules/app-framework" },
-    { "path": "../modules/app-shell" },
-    { "path": "../modules/feat-customer" },
-    { "path": "../modules/feat-invoice" }
+    {
+      "path": "../modules/feat-invoice"
+    },
+    {
+      "path": "../modules/feat-customer"
+    },
+    {
+      "path": "../modules/app-framework"
+    },
+    {
+      "path": "../modules/app-shell"
+    }
   ]
 }
 
